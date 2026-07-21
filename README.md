@@ -24,7 +24,3 @@
 - Giao thức mạng: **TCP/IP** (Transmission Control Protocol).
 - Giao tiếp dữ liệu: Dữ liệu (nét vẽ, tin nhắn chat, trạng thái phòng) được mã hóa dưới dạng chuỗi **JSON** chứa các thuộc tính như `Code`, `Username`, `RoomID`, `PenColor`, `ShapeTag`, `BitmapString`... 
 - Giao tiếp giữa Client và Server được định tuyến thông qua các mã `Code` (từ 0 đến 5) để nhận diện loại gói tin (Ví dụ: 0 là tạo phòng, 1 là tham gia phòng, 4 là dữ liệu nét vẽ, 5 là tin nhắn chat).
-
-## 🔗 Links & Demo
-- **Video Demo:** [YouTube](https://www.youtube.com/watch?v=fanNUTUCBWY)
-- **Mã nguồn (Source Code):** [GitHub Repository](https://github.com/TrungHieu-2412/BaiTapLapTrinhMang)
